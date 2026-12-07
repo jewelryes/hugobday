@@ -1,0 +1,52 @@
+body{
+    background-color:white;
+}
+#greetingButton{
+    font-size:22px;
+    border:2px solid black;
+    border-radius: 6px;
+padding: 5px;
+
+}
+#stevePhoto{
+    box-shadow:2px 2px 2px black;
+
+}
+
+@media (min-width:300px){
+#greetingButton{
+    font-size:112px;
+}
+#secondText{
+    font-size:52px;
+}
+
+}
+#submitButton{
+    font-size:52px;
+    padding:6px;
+    border-radius:9px;
+    width:23%;
+}
+#secondText{
+    color:white;
+}
+
+#age{
+    padding:7px;
+    border:2px solid white;
+    box-shadow:2px 2px 22px white;
+    width:30%;
+    font-size:33px;
+
+
+}
+#lastText{
+    color:white;
+    font-size:43px;
+
+}
+button:hover{
+    background-color:black;
+    color:red;
+}
